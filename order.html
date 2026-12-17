@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order pickup | Campus Fresh Laundry</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<a class="brand" href="index.html"><img src="images\logo.avif" alt="Campus Fresh Laundry logo" width="36" height="36"> Campus Fresh</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main">
+<a href="index.html">Home</a><a href="prices.html">Prices</a><a href="order.html">Order pickup</a>
+<button id="theme">Dark mode</button>
+</nav>
+</header>
+<main>
+<h1>Order a pickup</h1>
+<form id="order" novalidate>
+<label for="name">Your name</label><input id="name" autocomplete="name">
+<label for="phone">Phone number</label><input id="phone" type="tel" autocomplete="tel" placeholder="024 123 4567">
+<label for="hostel">Hostel and room</label><input id="hostel">
+<label for="date">Pickup date</label><input id="date" type="date">
+<fieldset><legend>Number of each item</legend><div id="items"></div></fieldset>
+<label for="notes">Notes (optional)</label><textarea id="notes" rows="3"></textarea>
+<p id="total" aria-live="polite">Estimated total: GH₵0</p>
+<p id="error" role="alert"></p>
+<button class="button">Send order on WhatsApp</button>
+</form>
+</main>
+<footer><p>Campus Fresh Laundry. Pickup around KNUST.</p></footer>
+</body>
+</html>
