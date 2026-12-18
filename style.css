@@ -45,4 +45,4 @@ body::before {
     url(images/background.jpg) center / cover no-repeat;
 }
 
-.hero img { min-width: 0; border-radius: 12px; }
+.hero img { min-width: 0; border-radius: 10px; }
